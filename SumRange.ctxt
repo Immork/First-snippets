@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=SumRange
+comment1.params=Enter_the_starting_point_of_range\ Enter_the_ending_point_of_range
+comment1.target=void\ main(int,\ int)
+numComments=2
